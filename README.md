@@ -2,7 +2,7 @@
 
 > **Read this first.** This repository is **documentation only** — no product code is
 > distributed from GitHub. The runnable open-source harness is
-> **[coil-agent](https://github.com/joeyfife/coil-agent)**; the paid product lives at
+> **[coil-agent](https://github.com/coiltrade/coil-agent)**; the paid product lives at
 > **[coil.trade](https://coil.trade)**.
 
 ## What Coil is
@@ -22,7 +22,7 @@ engine.
 | **Free API key** | `POST https://coil.trade/api/key` with an email — 25 live calls/day on the cheap slices. |
 | **Pay per read (x402)** | 15 endpoints, $0.001–$0.25 in USDC on Base or Algorand. No account. |
 | **Live subscription** | [the hosted Coil Scanner board](https://coil.trade/scanner) — $12/mo, the live board recomputed about every 5 minutes in US market hours. |
-| **Open-source harness** | [coil-agent](https://github.com/joeyfife/coil-agent) — reads the board, paper-trades it through Alpaca. MIT. |
+| **Open-source harness** | [coil-agent](https://github.com/coiltrade/coil-agent) — reads the board, paper-trades it through Alpaca. MIT. |
 
 **Check the record before trusting any of it — both of these are free and unauthenticated:**
 
@@ -79,7 +79,7 @@ Caveats — none of these are optional reading:
 |---|---|
 | Site | [coil.trade](https://coil.trade) |
 | For agents | [coil.trade/agents](https://coil.trade/agents) · [Robinhood pairing](https://coil.trade/agents/robinhood) |
-| Open-source harness | [joeyfife/coil-agent](https://github.com/joeyfife/coil-agent) |
+| Open-source harness | [coiltrade/coil-agent](https://github.com/coiltrade/coil-agent) |
 | How it works · FAQ · Use cases | [how-it-works](https://coil.trade/how-it-works) · [faq](https://coil.trade/faq) · [use-cases](https://coil.trade/use-cases) |
 | Buy ($29 one-time, Gumroad) | [6634161787305.gumroad.com/l/rtdctu](https://6634161787305.gumroad.com/l/rtdctu) |
 | Live board subscription | [coil.trade/scanner](https://coil.trade/scanner) |
